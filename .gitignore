@@ -1,0 +1,15 @@
+git
+rm
+--cached
+git
+rm
+--cached
+#variables de entornos
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+
+env/
+venv/
