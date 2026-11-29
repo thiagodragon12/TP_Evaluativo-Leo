@@ -92,7 +92,7 @@ class Prestamos():
         try:
             self.validarlimite(conexion,pres.persona)
             self.validacionSocio(conexion, pres.persona)
-            self.validacionSocio(conexion, pres.persona)
+            self.validacionPrestamosVen(conexion, pres.persona)
             actual = conexion.execute(
                 "SELECT lista FROM prestamos WHERE id = %s FOR UPDATE", (pres.id,)
             ).fetchone()
